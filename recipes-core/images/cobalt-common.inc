@@ -10,4 +10,4 @@ IMAGE_INSTALL += "gstreamer1.0-plugins-good-autodetect"
 
 TOOLCHAIN_HOST_TASK:append = " nativesdk-gn nativesdk-git"
 TOOLCHAIN_TARGET_TASK:remove = "virtual/cobalt-evergreen"
-TOOLCHAIN_TARGET_TASK:append = " ocdm-headers nlohmann-json"
+TOOLCHAIN_TARGET_TASK:append = " rialto-ocdm-link ocdm-headers nlohmann-json"
