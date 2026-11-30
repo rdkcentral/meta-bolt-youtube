@@ -1,12 +1,12 @@
 {
   "id": "com.rdkcentral.cobalt25.nplb-evergreen-compat-tests",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "versionName": "develop",
   "name": "Cobalt25 NPLB evergreen compat tests",
   "packageType": "application",
   "entryPoint": "/usr/bin/nplb-evergreen-compat-tests-launcher",
   "dependencies": {
-    "com.rdkcentral.base": "0.4.0"
+    "com.rdkcentral.base": "0.5.0"
   },
   "permissions": [
     "urn:rdk:permission:internet",
