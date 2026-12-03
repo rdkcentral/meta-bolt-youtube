@@ -1,0 +1,25 @@
+From 1a3f98615a62fea3b813b81df45e7274d20cf784 Mon Sep 17 00:00:00 2001
+From: Ansu Mathew <ansu.mathew@rdkcentral.com>
+Date: Thu, 3 Dec 2026 09:17:46 +0000
+Subject: [PATCH] Workaround for nplb build failure with latest larboard
+
+---
+ src/third_party/starboard/rdk/arm/args.gn | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/src/third_party/starboard/rdk/arm/args.gn b/src/third_party/starboard/rdk/arm/args.gn
+index 84e3c985..0da9217a 100644
+--- a/src/third_party/starboard/rdk/arm/args.gn
++++ b/src/third_party/starboard/rdk/arm/args.gn
+@@ -30,7 +30,7 @@
+ 
+ import("//cobalt/build/configs/evergreen_common.gn")
+ 
+-target_sysroot = getenv("OECORE_TARGET_SYSROOT")
++target_sysroot = getenv("PKG_CONFIG_SYSROOT_DIR")
+ target_cpu = "arm"
+ target_os = "linux"
+ starboard_path = "third_party/starboard/rdk/arm"
+-- 
+2.44.4
+
