@@ -4,6 +4,7 @@ RDEPENDS:${PN}:remove = "thunder-hang-recovery"
 DEPENDS:remove = "breakpad-wrapper"
 DEPENDS:remove = "rfc"
 DEPENDS:remove = "thunder-hang-recovery"
+DEPENDS:remove = "rdk-logger"
 
 DEPENDS += "curl"
 PACKAGECONFIG:remove = " sdnotify"

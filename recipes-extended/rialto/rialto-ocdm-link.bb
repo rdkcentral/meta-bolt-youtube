@@ -16,3 +16,5 @@ do_install() {
     ln -s -r ${D}${libdir}/libocdmRialto.so.1 ${D}${libdir}/libocdm.so
     install -D -m 0644 ${WORKDIR}/ocdm.pc ${D}${libdir}/pkgconfig/ocdm.pc
 }
+
+ALLOW_EMPTY:${PN} = "1"
