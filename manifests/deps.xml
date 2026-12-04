@@ -1,11 +1,11 @@
 <manifest>
   <remote name="rdkcentral" fetch="https://github.com/rdkcentral/"/>
 
-<!-- 2026Q2 release -->
-  <project remote="rdkcentral" name="meta-rdk" upstream="main" revision="refs/tags/1.20.0" path="meta-rdk"/>
-  <project remote="rdkcentral" name="meta-rdk-video" upstream="main" revision="refs/tags/1.20.0" path="meta-rdk-video"/>
+<!-- 2026Q3 release -->
+  <project remote="rdkcentral" name="meta-rdk" upstream="main" revision="refs/tags/1.23.0" path="meta-rdk"/>
+  <project remote="rdkcentral" name="meta-rdk-video" upstream="main" revision="refs/tags/1.23.0" path="meta-rdk-video"/>
   <project remote="rdkcentral" name="meta-rdk-auxiliary" upstream="main" revision="refs/tags/1.9.0" path="meta-rdk-auxiliary"/>
-  <project remote="rdkcentral" name="meta-rdk-oss-reference" upstream="main" revision="refs/tags/4.13.0" path="meta-rdk-oss-reference"/>
+  <project remote="rdkcentral" name="meta-rdk-oss-reference" upstream="main" revision="refs/tags/4.15.0" path="meta-rdk-oss-reference"/>
 
-  <project remote="rdkcentral" name="meta-bolt-distro" upstream="main" revision="refs/tags/0.4.0" path="bolt"/>
+  <project remote="rdkcentral" name="meta-bolt-distro" upstream="main" revision="refs/tags/0.5.0" path="bolt"/>
 </manifest>
