@@ -32,7 +32,7 @@ PR = "r${CR}"
 SRCREV_cobalt = "3befd332486952f6603ae3baf2a8713878d6e200"
 SRCREV_depottools = "2cea9cdd785391335d448773124631cb711225e2"
 # develop, Nov 23, 2026
-SRCREV_larboard = "07924c7c9e3e9a069d76ffee81a37aa7adbd8729"
+SRCREV_larboard = "a128593a9ee9e81d991f22cc01b9ee708d090f57"
 
 SRCREV_FORMAT = "cobalt_larboard"
 PV .= "+git${SRCPV}"
@@ -84,6 +84,9 @@ PACKAGECONFIG[rdkservices]   = "rdk_enable_rdkservices_api=true,rdk_enable_rdkse
 GN_ARGS_EXTRA ?= ""
 GN_ARGS_EXTRA:append:arm = " rdk_arm_call_convention="${@bb.utils.contains('TUNE_FEATURES', 'callconvention-hard', 'hardfp', 'softfp', d)}""
 GN_ARGS_EXTRA:append = " ${PACKAGECONFIG_CONFARGS}"
+
+# PoC: enable microphone support
+GN_ARGS_EXTRA:append = " rdk_enable_poc_microphone=true"
 
 inherit python3native pkgconfig breakpad-wrapper ccache
 

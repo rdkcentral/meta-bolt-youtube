@@ -15,5 +15,17 @@
     "urn:rdk:permission:rialto"
   ],
   "configuration": {
+    "urn:rdk:config:env": {
+      "SB_SOFTMIC_LOG_LEVEL": "DEBUG",
+      "SB_SOFTMIC_URL": "ws://127.0.0.1:9881/mic"
+    },
+    "urn:rdk:config:network": [
+      {
+        "name": "softmic-daemon",
+        "port": 9881,
+        "protocol": "tcp",
+        "type": "imported"
+      }
+    ]
   }
 }
